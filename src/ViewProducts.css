@@ -1,0 +1,176 @@
+/* =========================
+   VIEW PRODUCTS
+========================= */
+
+.view-container {
+  width: 90%;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+
+.view-container h2 {
+  text-align: center;
+  color: #172033;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+/* Search */
+
+.view-container input {
+  width: 280px;
+  padding: 11px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #d5dce5;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.view-container input:focus {
+  border-color: #168df5;
+  box-shadow: 0 0 0 3px rgba(22, 141, 245, 0.12);
+}
+
+/* Table */
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Header */
+
+.product-table th {
+  background: #168df5;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Rows */
+
+.product-table td {
+  padding: 13px;
+  text-align: center;
+  border-bottom: 1px solid #e5e9ef;
+  color: #394150;
+  font-size: 14px;
+}
+
+/* Alternate row */
+
+.product-table tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+/* Hover */
+
+.product-table tbody tr:hover {
+  background: #eef7ff;
+}
+
+/* Product name */
+
+.product-table td:first-child {
+  font-weight: 600;
+  color: #172033;
+}
+
+/* Price */
+
+.product-table td:nth-child(2) {
+  color: #168df5;
+  font-weight: 600;
+}
+
+/* Quantity */
+
+.product-table td:nth-child(3) {
+  font-weight: 600;
+}
+
+/* =========================
+   EDIT BUTTON
+========================= */
+
+.edit-btn {
+  background: #198754;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #157347;
+}
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background: #bb2d3b;
+}
+
+/* =========================
+   VIEW DETAILS
+========================= */
+
+.view-btn {
+  background: #eef5ff;
+  color: #168df5;
+  border: 1px solid #cfe4ff;
+  padding: 8px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.view-btn:hover {
+  background: #168df5;
+  color: white;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+  .view-container {
+    width: 94%;
+    padding: 15px;
+    overflow-x: auto;
+  }
+
+  .product-table {
+    min-width: 750px;
+  }
+
+  .view-container input {
+    width: 90%;
+  }
+}

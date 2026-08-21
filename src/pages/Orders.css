@@ -1,0 +1,57 @@
+.orders-page {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.orders-header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #1f2937;
+}
+
+.orders-header p {
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+.orders-card {
+  margin-top: 25px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.orders-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-card th {
+  background: #f1f5f9;
+  color: #374151;
+  padding: 14px;
+  text-align: left;
+}
+
+.orders-card td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+}
+
+.status {
+  background: #dbeafe;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 30px !important;
+  color: #888 !important;
+}
